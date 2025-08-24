@@ -1,4 +1,4 @@
-# reduccion_movilidad
+# Connect4
 
 Creating an application using Google Spreadsheet API as a backend.
 
