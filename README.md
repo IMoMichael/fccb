@@ -1,4 +1,4 @@
-# Connect4
+# waffle
 
 Creating an application using Google Spreadsheet API as a backend.
 
